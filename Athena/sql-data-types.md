@@ -1,0 +1,19 @@
+### Data type list
+- Boolean: true or false
+- Tinyint: 8 bit signed integer
+- Smallint: 16 bit signed integer
+- Integer: 32 bit signed integer (int: for DDL, integer: for DQL)
+- Bigint: 9.2 quintillion in either direction
+- Float: 32 bit signed single-precision floating point number
+- Double: 64 bit signed double-precision floating point number
+- Decimal (precision, scale)L you specify the extra precision and scale, both values max to 38 
+- Char(n): fixed length character data expected provided by n eg. char(3) = cat, dog, car 
+- Varchar(n): variable length character data between 1 and 65535 
+- String: a string literal enclosed in single or double quotes
+- IPaddress: represent an IP address in DML queries. Not supported for DDL
+- Binary: used in parquet 
+- Date: in ISO format, such as YYYY-MM-DD 
+- Timestamp: date and time instant in a java.sql.Timestamp eg '2008-09-15 03:04:05.324'
+- Array: an array of a data type eg. ARRAY[1,2,3]
+- Map: basically a python dictionary 
+- Struct: a collection of elements of different component types 
