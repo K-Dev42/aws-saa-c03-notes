@@ -5,3 +5,5 @@ Elastic File System (EFS) is a file storage service for EC2 instances
 - EC2 instances install the NFSv4.1 client and can then mount the EFS volume
 - EFS is using the Network File System version 4 (NFSv4) protocol
 - EFS based per spaced used starting at $0,30 GB / month
+
+> This can be shared across multiple EC2 instances
